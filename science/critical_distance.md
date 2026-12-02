@@ -39,7 +39,7 @@ For a CPTP map $`\Phi`$, split each Kraus operator as $`K_j=c_jI+L_j`$, with $`\
 
 ```math
 \Phi^\ast(H_B)-H_B=i[H_B,G]+\sum_j\mathcal D_{L_j}(H_B).
-\tag{1}
+\qquad\text{(1)}
 ```
 
 Indeed, the trace-preservation condition replaces the scalar and Hermitian cross terms by $`-\tfrac12\{\sum_j L_j^\dagger L_j,H_B\}`$. The anti-Hermitian cross terms give the commutator in (1).
@@ -57,9 +57,8 @@ Use a nonzero one-site effect $`q(I+xX_a+yY_a+zZ_a)`$, where $`q>0`$ and $`e=(x,
 \mathrm{Tr}\bigl(T_j(r)O_C\bigr)
 &=\langle \sigma_j^a O_C\rangle
 -\langle\sigma_j^a\rangle\langle O_C\rangle,\\
-W_r(e)&=n(e)\omega_C+\sum_j e_jT_j(r).
+W_r(e)&=n(e)\omega_C+\sum_j e_jT_j(r).\qquad\text{(2)}
 \end{aligned}
-\tag{2}
 ```
 
 the conditional state is $`W_r(e)/n(e)`$. Here $`\sigma_j^a`$ is one of $`X_a,Y_a,Z_a`$. The one-site connected $`XX`$, $`YY`$ and $`ZZ`$ autocorrelations all tend to zero in the critical ground state [Pfeuty](../references/RELATED_WORK.md#pfeuty1970).
@@ -70,7 +69,7 @@ For a local generator $`g\cdot\sigma^b`$ with real $`g`$, the energy derivative 
 
 ```math
 2Jc_r(y,-x,0)\cdot g.
-\tag{3}
+\qquad\text{(3)}
 ```
 
 The derivative of $`X_b`$ is $`i[H_B,X_b]=2JY_b`$. The derivative of $`Y_b`$ is real and odd under spin parity, so it can correlate only with $`X_a`$ among the single-site Pauli effects. Stationarity of $`X_aY_b`$ makes that correlation equal to $`-\langle i[H,X_a]Y_b\rangle=-2Jc_r`$. The derivative of $`Z_b`$ is imaginary and even under spin parity. Every one-site Pauli effect has either the wrong parity or the wrong reality to correlate with it. The unconditioned derivatives vanish by stationarity. Together these facts give (3).
@@ -80,7 +79,7 @@ For $`U(g)=\exp(i g\cdot\sigma^b)`$, the quadratic energy cost in the reference 
 ```math
 D=\mathrm{diag}(d_x,d_y,d_z)
 =\mathrm{diag}(4J/\pi,12J/\pi,8J/\pi).
-\tag{4}
+\qquad\text{(4)}
 ```
 
 The use of this real form for unitary rotations follows the all-channel argument in Section 1. That argument uses positivity of the full complex form.
@@ -95,7 +94,7 @@ The unitaries minimizing the branch energy all lie near the identity modulo phas
 \frac{F_r(e)}{c_r^2}\ \longrightarrow\
 F_0(e)=\frac{J^2}{1+mz}
 \left(\frac{y^2}{d_x}+\frac{x^2}{d_y}\right).
-\tag{5}
+\qquad\text{(5)}
 ```
 
 To justify dividing by $`c_r^2`$ even though other correlations in (2) can decay more slowly, denote the energy increase along $`U(g)`$ by $`f(e,g;T)`$. Solve its stationarity equation in the form
@@ -118,7 +117,7 @@ On the unit sphere the affine function $`F_0(0,1,0)+b_0z`$, with $`b_0=-mJ^2/d_x
 \frac{J^2}{1+mz}
 \left[\frac{1-m^2}{d_x}z^2+
 \left(\frac{1}{d_x}-\frac{1}{d_y}\right)x^2\right].
-\tag{6}
+\qquad\text{(6)}
 ```
 
 Both coefficients are positive. Equality holds exactly at the two $`Y`$ poles, and the difference has positive Hessian in the sphere coordinates $`(x,z)`$ near each pole.
