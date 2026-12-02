@@ -208,6 +208,7 @@ Uniform spatial consequences require control of $h_B$, $\kappa_B$, and the relev
 | Why must weak steering give a quadratic energy response? | [General information theorem and proof](energy_information.md) |
 | What local energy scale replaces the bulk gap? | [Local stiffness and the critical Ising certificate](local_stiffness.md) |
 | How does a spatial correlation envelope constrain extraction? | [Correlation bounds](correlation_bounds.md) |
+| What is the optimal one-site yield in the critical Ising chain? | [Critical distance theorem](critical_distance.md) |
 | Can the information and correlation powers be improved? | [Exact sharpness examples](sharpness.md) |
 | What energy and resources do the statements describe? | [Physical interpretation](interpretation.md) |
 

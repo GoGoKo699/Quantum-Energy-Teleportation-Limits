@@ -14,6 +14,8 @@ Scientific entrypoints:
   branch bound, Pinsker step and the all-channel information theorem.
 - science/local_stiffness.md: all-operator generalized eigenvalue, gap corollary,
   exact periodic critical Ising certificate and uniform thermodynamic constants.
+- science/critical_distance.md: exact one-site critical Ising optimum at
+  sufficiently large separation, with all-channel and all-effect converses.
 - science/correlation_bounds.md: support-aware Alice effect normalization,
   outcome-independent squared correlation bound and spatial envelope conditions.
 - science/sharpness.md: exact three-qubit information example and four-qubit
@@ -41,7 +43,8 @@ Reader routes:
   particular reader's background or study history.
 - For the general converse: model and the complete energy_information proof.
 - For criticality: local_stiffness, including the full complex operator space.
-- For spatial decay: correlation_bounds and its uniformity assumptions.
+- For spatial decay: correlation_bounds for uniform envelopes, and
+  critical_distance for the exact one-site critical Ising law.
 - For exponent sharpness: sharpness; do not confuse coupling/measurement limits
   with distance limits.
 - For reproduction: verification/README.md and the actual scripts.
@@ -62,8 +65,10 @@ Preserve the following distinctions:
 - Every measurement outcome is probability weighted. Successful-postselection
   energy alone is a different quantity.
 - The instantaneous model includes no energy propagation between the operations.
-- The exact examples prove sharp information/correlation powers, not a sharp
-  universal distance exponent or optimal prefactor.
+- The exact few-qubit examples establish the information and correlation
+  powers. The separate Ising result takes the thermodynamic limit at fixed
+  separation first and optimizes over all single-site instruments and conditional
+  single-site channels. Its exponent and attainable formula come from Hotta.
 - Earlier model-specific linear information laws and squared-correlation
   protocols are prior work. Read the related-work comparison before claiming
   originality.

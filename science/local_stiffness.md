@@ -25,12 +25,12 @@ $$
 
 respectively. The local excitation stiffness is
 
-$$
+```math
 \boxed{\displaystyle
 \kappa_B=\inf_{O:\,G_B(O,O)\gt 0}
 \frac{K_B(O,O)}{G_B(O,O)}.}
 \qquad\text{(1)}
-$$
+```
 
 The optimization includes complex coefficients in a local operator basis. Restricting $O$ to Hermitian generators can give a larger constant that need not be valid for the Kraus operators of a channel. If $G_B$ is identically zero, all local operations are trivial on the reference vector; the inequality below holds with any positive constant. Otherwise the infimum is a minimum because the quotient space is finite dimensional.
 
@@ -270,15 +270,15 @@ $$
 
 The local stiffness is their minimum, $\kappa_N=\kappa_-(m_N)$. Its limit is
 
-$$
+```math
 \boxed{\displaystyle
 \kappa_{\ast}=
 \frac{2J\left[2/\pi-\sqrt{1-12/\pi^2+48/\pi^4}\right]}{1-4/\pi^2}
 =0.37125191\ldots\,J\gt 0.}
 \qquad\text{(18)}
-$$
+```
 
-For unitary feedback alone one can use a larger constant. Writing $U=e^{i\alpha}(\cos\theta\,I+i\sin\theta\,\boldsymbol n\cdot\boldsymbol\sigma)$ with a real unit vector $\boldsymbol n$, its variance and cost are
+For unitary feedback alone one can use a larger constant. Writing $`U=e^{i\alpha}(\cos\theta\,I+i\sin\theta\,\boldsymbol n\cdot\boldsymbol\sigma)`$ with a real unit vector $\boldsymbol n$, its variance and cost are
 
 $$
 G_B(U,U)=\sin^2\theta(1-m_N^2n_z^2),
@@ -342,11 +342,11 @@ $$
 
 The two neighbors are distinct for $N\geq4$. Their $X$ operators commute, and the two Pauli components on $b$ anticommute. The spectrum of $H_B$ is symmetric about zero. Therefore
 
-$$
+```math
 H_B^2=J^2\big[I+(X_{b-1}+X_{b+1})^2\big],
 \qquad h_B=\Vert H_B\Vert=\sqrt5\,J.
 \qquad\text{(22)}
-$$
+```
 
 Also $\omega_B=(I+m_NZ_b)/2$, so
 
@@ -372,6 +372,6 @@ The global-gap coefficient obtained by replacing $\kappa_N$ with $\Delta_N$ inst
 
 The result is a uniform sequence of finite-volume inequalities. For fixed finite Alice and Bob regions, any thermodynamic limit of their reduced states preserves (7): local energy expectations converge, and the mutual information of the fixed-dimensional classical–quantum output of any fixed finite-outcome instrument is continuous. Thus the limiting Ising state inherits a finite energy–information coefficient without requiring a gapped infinite-volume Hamiltonian.
 
-This calculation establishes the local coefficient. A consequence for spatial decay additionally requires a correlation envelope for the full operator classes on Alice's region and $C$; see [correlation_bounds.md](correlation_bounds.md). A single spin correlator does not establish that envelope.
+This calculation establishes the local coefficient used in the [general spatial envelope](correlation_bounds.md). The [critical distance theorem](critical_distance.md) uses the same positive local stiffness and a separate commutator-response calculation to prove the optimal one-site yield at large separations in the thermodynamic limit.
 
 The standalone [check_critical_ising.py](../verification/check_critical_ising.py) uses only NumPy. It diagonalizes rings of sizes $4,5,6,8$, including an odd ring to check the parity boundary condition. It compares the ground energy, exact gap, parity, local reduced spectrum, local matrices, and generalized eigenvalues with the formulas above. It also checks the three-site norm in (22) and the uniform matrix inequality (21). The script prints one JSON object and exits nonzero on a failed check. Its output is a normalization and boundary-condition check; the claims for every $N$ follow from the analytic derivation.

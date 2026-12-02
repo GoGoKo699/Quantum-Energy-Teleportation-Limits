@@ -112,7 +112,7 @@ These can be implemented by the positive Kraus operators $\sqrt{E_s}$. The proba
 
 The ground state has definite excitation parity. Thus the expectation of $X_A$ times an even-parity operator on $C$ vanishes. This makes the quadratic cost independent of the outcome. Direct Pauli algebra gives
 
-$$
+```math
 \begin{aligned}
 C
 &=\langle Y_BH_BY_B-H_B\rangle\\
@@ -125,7 +125,7 @@ D
 =\frac{Jt}{2\sqrt2}.
 \end{aligned}
 \qquad\text{(S6)}
-$$
+```
 
 The ground-state correlators used here are
 

@@ -321,7 +321,7 @@ For a concrete choice $t=1/2$, this protocol gives
 | Feedback angle | $\theta_{\ast}\approx-0.082574339$ radians |
 | Average energy decrease | $E_{\mathrm{ext}}/J\approx0.0073152433$ |
 
-The theorem applies with $\kappa_B=\Delta=J/\sqrt2$, $\lambda_B=1/4$, and the centered norm $h_B=3J/(2\sqrt2)$. It gives $E_{\mathrm{ext}}\le9\sqrt2\,J I(M:C)$, which is about $1.36941J$ at this measurement strength. The explicit protocol lies below that general bound; the theorem's coefficient need not be optimal for this particular Hamiltonian.
+The theorem applies with $\kappa_B=\Delta=J/\sqrt2$, $\lambda_B=1/4$, and the centered norm $h_B=3J/(2\sqrt2)$. It gives $`E_{\mathrm{ext}}\le9\sqrt2\,J I(M:C)`$, which is about $1.36941J$ at this measurement strength. The explicit protocol lies below that general bound; the theorem's coefficient need not be optimal for this particular Hamiltonian.
 
 As $t$ tends to zero, the same exact formulas give
 
@@ -334,9 +334,17 @@ $$
 
 The state and its gap stay fixed while the measurement becomes less informative. Both information and achieved energy vanish at the same order. This is the meaning of information sharpness in [M24](MILESTONES.md#m24); it does not assert an optimal coefficient or a spatial decay exponent. The [verification guide](../verification/README.md) links the numerical checks of the states, spectra, and energy changes, while the exact derivation remains in the scientific account.
 
+<a id="critical-ising-optimum"></a>
+
+## 7. Why the critical Ising rotation is optimal
+
+Return to Watrous, Chapter 2, for Kraus operators and measurement effects. Write a Bob Kraus operator as a scalar times the identity plus a traceless part. Trace preservation then separates the energy change into a commutator and a quadratic form in the traceless parts. At a unitary minimum the commutator expectation vanishes. Positive local stiffness makes the remaining quadratic form positive when a branch state is close to the unmeasured state. This is how the [proof](../science/critical_distance.md#1-weak-steering-makes-unitary-feedback-sufficient) compares a unitary with all channels.
+
+A one-qubit effect is a positive weight times the identity plus a Bloch-vector term. In a complete measurement the weighted vectors sum to zero. To certify the $Y$ measurement, bound the unnormalized optimal branch yield by a constant plus a term linear in the $Z$ component. The linear term vanishes in the measurement average, and both $Y$ outcomes reach the bound. Work through [M27](MILESTONES.md#m27) for the commutator calculation and the supporting bound.
+
 <a id="project-specific-steps"></a>
 
-## 7. What the project adds beyond the anchor
+## 8. What the project adds beyond the anchor
 
 The full argument joins several ingredients with different roles. The book establishes the quantum-information framework. The project derives the quantitative response estimate and connects it to a specified energy observable. Its broader consequences require further hypotheses, recorded in the corresponding scientific files.
 
@@ -346,7 +354,7 @@ The full argument joins several ingredients with different roles. The book estab
 | Compare response with excitation cost | The support estimate and local operator $L$ retain a restoring cost and yield the quadratic optimization. | [Energy-information proof](../science/energy_information.md); [M11](MILESTONES.md#m11) through [M16](MILESTONES.md#m16). |
 | Control rare outcomes and connected correlations | Positivity and the occupied support of Alice's marginal control effect norms, giving a squared-correlation bound without a minimum outcome probability. Uniform spatial statements need uniform coefficients and a suitable correlation envelope. | [Correlation bounds](../science/correlation_bounds.md); [M17](MILESTONES.md#m17) through [M19](MILESTONES.md#m19). |
 | Keep a local coefficient at criticality | An exact generalized eigenvalue calculation shows that all-operator local stiffness can stay positive while the finite-ring global gap closes. | [Local stiffness](../science/local_stiffness.md); [M20](MILESTONES.md#m20) through [M22](MILESTONES.md#m22). |
-| Establish what the powers mean | Separate exact families establish sharp dependence on record information and on state correlations. They do not establish a sharp distance exponent. | [Sharpness](../science/sharpness.md); [M23](MILESTONES.md#m23) through [M27](MILESTONES.md#m27). |
+| Establish what the powers mean | Separate exact families establish sharp dependence on record information and on state correlations. The critical Ising proof optimizes over operations as distance increases. | [Sharpness](../science/sharpness.md) · [Critical distance theorem](../science/critical_distance.md) · [M23](MILESTONES.md#m23) through [M27](MILESTONES.md#m27). |
 
 The coefficient depends on $h_B$, $\kappa_B$, and $\lambda_B$. Its uniformity is an explicit condition when comparing a family of systems. The theorem treats the average decrease in **total interacting system energy during Bob's feedback**. For a general channel, this decrease can include energy and entropy exchanged with an apparatus; the cost of preparing, controlling, and resetting that apparatus is not included in $E_{\mathrm{ext}}$. The [physical interpretation](../science/interpretation.md), [M28](MILESTONES.md#m28), and [M30](MILESTONES.md#m30) connect that accounting to the theorem's operational meaning.
 

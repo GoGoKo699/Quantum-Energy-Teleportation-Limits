@@ -9,7 +9,11 @@ import platform
 import subprocess
 import sys
 
-SCRIPTS = ("check_energy_information.py", "check_critical_ising.py")
+SCRIPTS = (
+    "check_energy_information.py",
+    "check_critical_ising.py",
+    "check_critical_distance.py",
+)
 
 
 def main() -> int:
