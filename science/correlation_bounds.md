@@ -16,12 +16,12 @@ $$
 
 The marginal states can be rank deficient. For Hermitian operators $X$ on $A$ and $Y$ on $C$, assume the envelope
 
-$$
+```math
 \left|\mathrm{Tr}\omega_{AC}(X\otimes Y)
 -\mathrm{Tr}(\omega_AX)\mathrm{Tr}(\omega_CY)\right|
 \leq f(A,C)\,\Vert X\Vert\,\Vert Y\Vert.
 \qquad\text{(1)}
-$$
+```
 
 One can use any established upper bound $f(A,C)$; it need not be the smallest possible one. The norms in (1) are operator norms. Both operator classes include all bounded Hermitian operators supported on the stated regions. A bound proved for selected spin components alone does not meet this hypothesis.
 
@@ -112,13 +112,13 @@ $$
 
 Substitution into (2) proves
 
-$$
+```math
 \boxed{\displaystyle
 E_{\rm ext}\leq
 \frac{h_B^2r_A}{\kappa_B\lambda_A\lambda_B}
 \,f(A,C)^2.}
 \qquad\text{(7)}
-$$
+```
 
 The number of outcomes and their individual probabilities do not appear. Positivity of the effects supplies the normalization without an outcome-probability floor. Since $r_A\lambda_A\leq1$, equation (7) is at least as strong as the coefficient $1/\lambda_A^2$ obtained by squaring (5) separately on every branch. The elementary bound $\Vert\sigma_m-\omega_C\Vert_1\leq2$ can also be combined with (6) if a bound at small separations is desired.
 
@@ -130,10 +130,10 @@ For finite-range bounded spin interactions with a unique ground state and a posi
 
 For fixed finite regions and a uniformly bounded interaction family with a uniform gap, these results give an envelope of the form
 
-$$
+```math
 f(A,C)\leq C_{A,C}\,e^{-d(A,C)/\xi},
 \qquad\text{(8)}
-$$
+```
 
 with constants controlled by the interaction, gap, geometry, and support sizes. If $h_B$, $r_A$, $\kappa_B^{-1}$, $\lambda_A^{-1}$, $\lambda_B^{-1}$, and the clustering constants are uniformly bounded, equation (7) gives
 
@@ -158,4 +158,4 @@ Equation (9) can therefore be written using $d(A,B)$ after multiplying its prefa
 
 The critical Ising calculation in [local_stiffness.md](local_stiffness.md) proves that $\kappa_B$ and $\lambda_B$ remain bounded away from zero for a single-site receiver while the global gap closes. This keeps the energy–information theorem finite at criticality. A spatial bound at criticality additionally needs an envelope satisfying (1) for every operator on the chosen Alice region and the full interaction neighborhood $C$.
 
-If such an envelope is established as $f(A,C)\leq C_{A,C}d(A,C)^{-\alpha}$, equation (7) gives an energy upper envelope proportional to $d(A,C)^{-2\alpha}$ under the same conditioning assumptions. This is a conditional implication. The present derivation does not replace the full operator-envelope hypothesis with a known asymptotic for one spin correlator, and it does not identify an exact optimal critical QET distance exponent.
+If such an envelope is established as $f(A,C)\leq C_{A,C}d(A,C)^{-\alpha}$, equation (7) gives an energy upper envelope proportional to $d(A,C)^{-2\alpha}$ under the same conditioning assumptions. The [optimal one-site critical Ising result](critical_distance.md) uses a distinct argument: the commutator response depends on the $YY$ correlation, and positive stiffness makes unitary feedback sufficient at large separation. Optimizing Alice's effects then proves the exact large-distance law for that model.

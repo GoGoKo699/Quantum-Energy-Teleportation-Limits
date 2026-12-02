@@ -11,7 +11,7 @@ python3 -m pip install -r verification/requirements.txt
 python3 verification/run_all.py
 ```
 
-The runner prints a JSON object with an overall `ok` field and returns a nonzero exit code if either check fails. It does not write files unless an output path is supplied:
+The runner prints a JSON object with an overall `ok` field and returns a nonzero exit code if a check fails. It does not write files unless an output path is supplied:
 
 ```bash
 python3 verification/run_all.py --output verification/actual/research_checks.json
@@ -48,6 +48,16 @@ python3 verification/check_critical_ising.py
 Dense Hamiltonians for rings of sizes $N=4,5,6,8$ are diagonalized. Including odd $N$ checks the fermion-parity boundary convention. The calculation checks the ground and first-excited parities, ground energy, global gap, one-site marginal, neighboring correlator, full complex local covariance and energy forms, generalized eigenvalues, centered local norm, and uniform stiffness matrix inequality.
 
 The largest formula discrepancy in the recorded run was below $7\times10^{-15}$. The positive stiffness for every $N\ge4$ and the thermodynamic limit follow from the determinant argument and exact expressions in [Local excitation stiffness](../science/local_stiffness.md). The finite sample does not establish those limits.
+
+### Critical Ising distance protocol
+
+```
+python3 verification/check_critical_distance.py
+```
+
+The verifier uses the even-sector ground states of periodic rings with six, eight and ten spins, at every distinct separation from two to half the ring. It reconstructs the Pauli energy derivatives, obtains the optimum over qubit unitaries from a four-dimensional quaternion quadratic form, and checks the resulting complex Kraus cost form. Positive slack and zero first variation certify the branch optimum over all local channels at each of 390 sampled effects per ring and distance. It also checks the two-pole yield formula and the supporting affine bound at those effects.
+
+The finite sample checks the local algebra and illustrates the measurement optimization. The continuum support argument and the thermodynamic limit are proved in the [critical distance theorem](../science/critical_distance.md).
 
 ## Reproduce the figure
 

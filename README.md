@@ -2,7 +2,7 @@
 
 A remote measurement can make locally inaccessible energy available to a receiver. How strongly can the extracted energy respond when the measurement reveals very little about the receiver's surroundings?
 
-This project establishes a quadratic response bound for arbitrary local measurement instruments and arbitrary outcome-dependent quantum channels. The controlling energetic scale is **local excitation stiffness**. For a unique ground state, a nonzero bulk spectral gap is sufficient; an exactly solved critical Ising example shows that it is not necessary.
+This project establishes a quadratic response bound for arbitrary local measurement instruments and arbitrary outcome-dependent quantum channels. The controlling energetic scale is **local excitation stiffness**, which can stay positive even as the bulk gap closes. In the critical Ising chain, the project also proves that Hotta's single-spin protocol maximizes the transferred energy at sufficiently large separations.
 
 ## Main result
 
@@ -36,8 +36,9 @@ The proof retains the energy that a feedback channel would cost on the unmeasure
 | Squared connected-correlation bound | A valid spatial correlation envelope can be squared when the local constants are uniform | [Correlation bounds](science/correlation_bounds.md) |
 | Exact small-system families | The information power one and correlation power two are both attained | [Sharpness](science/sharpness.md) |
 | Critical Ising receiver | The information coefficient stays finite while the bulk gap closes | [Local excitation stiffness](science/local_stiffness.md) |
+| Optimal critical Ising distance law | Hotta's one-site protocol is exactly optimal at sufficiently large separation $r$, with energy decaying as $r^{-9/2}$ | [Critical distance theorem](science/critical_distance.md) |
 
-The spatial corollary additionally depends on Alice's local support rank and smallest positive marginal eigenvalue. It does not identify an optimal distance-decay exponent. The exact families establish sharp powers of information and correlation, not sharp powers of distance.
+The general spatial corollary depends on Alice's local support rank and smallest positive marginal eigenvalue. For the critical Ising result, a separate proof uses the local commutator response and optimizes over all measurements on Alice's site and all channels on Bob's site. The result takes the thermodynamic limit first.
 
 ![Exact critical Ising curves: the local excitation stiffness tends to a positive constant while the bulk gap tends to zero.](figures/critical_stiffness.svg)
 
@@ -45,7 +46,7 @@ The curves use the exact finite-ring formulas in [Local excitation stiffness](sc
 
 ## Read the science
 
-Start with the [operational model and result map](science/model.md), then follow the [general proof](science/energy_information.md). The [local-stiffness calculation](science/local_stiffness.md) explains why a bulk gap can be replaced by a local energy scale. The [correlation bound](science/correlation_bounds.md) and [attaining examples](science/sharpness.md) give the corresponding physical consequences.
+Start with the [operational model and result map](science/model.md), then follow the [general proof](science/energy_information.md). The [local-stiffness calculation](science/local_stiffness.md) supplies the local cost for the [critical Ising optimum](science/critical_distance.md). The [correlation bound](science/correlation_bounds.md) and [attaining examples](science/sharpness.md) give the general envelope and its sharp powers.
 
 The [interpretation](science/interpretation.md) connects the results, the energy ledger and the assumptions. [Related work](references/RELATED_WORK.md) compares actual statements and operational models; the [bibliography](references/references.bib) supplies the primary sources.
 
@@ -53,7 +54,7 @@ The [interpretation](science/interpretation.md) connects the results, the energy
 
 The single educational anchor is **John Watrous, *The Theory of Quantum Information* (2018)**. The [Watrous bridge](learning/ANCHOR_AND_BRIDGE.md) identifies the relevant parts of the author's available text, translates the notation and entropy conventions, and connects its channel and information tools to the energy bound developed here.
 
-The [30-milestone map](learning/MILESTONES.md) gives a common understanding route through the project. Its **10 background/preliminaries milestones** assemble states, operations, local energy, distinguishability and information into the QET setting. Its **20 narrative/innovation milestones** follow the balance between cost and response through the information ceiling, spatial consequence, critical-chain certificate, sharpness examples and physical interpretation.
+The [30-milestone map](learning/MILESTONES.md) gives a common understanding route through the project. Its **10 background/preliminaries milestones** assemble states, operations, local energy, distinguishability and information into the QET setting. Its **20 narrative/innovation milestones** develop the energy ceiling, sharpness examples and the proof of the optimal critical distance law.
 
 Each milestone has a central question, an understanding target, dependencies, a conceptual connection and source pointers. Use the bridge alongside the map for self-directed study. The [reading guide](llms.txt) routes scientific and learning questions to their authoritative files; the direct proof route above remains available for specialist reading.
 
@@ -72,9 +73,9 @@ The deterministic checks reconstruct finite Hamiltonians, instruments and channe
 
 The energy observable includes interaction terms crossing Bob's boundary. For arbitrary channels, the theorem bounds **system-energy decrease**; it does not equate that decrease with a controller's net work after heat, preparation and reset costs. The protocol is one-way and has no intervening propagation.
 
-Uniform asymptotic bounds require controlled local stiffness, energy norms and local marginal eigenvalues. A fixed local dimension alone does not guarantee that conditioning. The coefficient is explicit but is not claimed optimal.
+Uniform asymptotic bounds require controlled local stiffness, energy norms and local marginal eigenvalues. A fixed local dimension alone does not guarantee that conditioning. The explicit information-bound coefficient applies to general systems. The separate critical theorem gives the exact optimum under its one-site assumptions and leaves the first separation for exact optimality undetermined.
 
-Model-specific linear energy-information relations and correlator-squared feedback formulas are established QET results. The contribution developed here is a general converse for the stated operation class, with support-aware constants and a local-stiffness formulation. The [prior-work comparison](references/RELATED_WORK.md) credits those earlier relations and the local-passivity framework.
+Model-specific linear energy-information relations and correlator-squared feedback formulas are established QET results. The [prior-work comparison](references/RELATED_WORK.md) credits those earlier relations, the local-passivity framework and Hotta's protocol, including its value and distance exponent.
 
 ## Purpose and contact
 

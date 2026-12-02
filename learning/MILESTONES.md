@@ -2,7 +2,7 @@
 
 A distant measurement can help a receiver lower the energy of an interacting quantum system. The central question is how the receiver's gain is limited by the information in the measurement record and by the ground state's correlations. Understanding the answer requires connecting the local energy cost of feedback to a statement that covers every allowed measurement and feedback channel.
 
-This map has **10 background/preliminaries milestones** and **20 narrative/innovation milestones**. The background phase assembles states, support, channels, measurements, energy locality, and information into the complete QET setting. The narrative phase develops the response estimate into the universal bounds, then connects the critical-system certificate and two sharpness examples to their physical meaning. M10 and M30 integrate their respective phases.
+This map has **10 background/preliminaries milestones** and **20 narrative/innovation milestones**. The background phase assembles states, support, channels, measurements, energy locality, and information into the QET setting. The narrative phase develops the general bounds, the sharpness examples, and the optimal critical Ising protocol. M10 and M30 integrate their respective phases.
 
 The allocation follows this project's structure: its foundations are concentrated in finite-dimensional quantum information, while its main argument has several distinct consequences and supporting examples. The canonical science pages contain the full proofs and calculations. The milestones identify the connections needed to understand those results as one scientific account.
 
@@ -38,7 +38,7 @@ The single educational anchor is John Watrous, *The Theory of Quantum Informatio
 | [M24](#m24) | Narrative | Sharp dependence on record information |
 | [M25](#m25) | Narrative | A weak link creates linear state correlations |
 | [M26](#m26) | Narrative | Sharp quadratic dependence on state correlations |
-| [M27](#m27) | Narrative | What the two sharpness examples establish |
+| [M27](#m27) | Narrative | Optimal one-site extraction at criticality |
 | [M28](#m28) | Narrative | The physical energy ledger and protocol boundaries |
 | [M29](#m29) | Narrative | Established ingredients and the added response estimate |
 | [M30](#m30) | Narrative | The complete energy–information argument |
@@ -313,13 +313,13 @@ This phase builds the local response estimate into the universal energy ceiling.
 
 <a id="m27"></a>
 
-### M27. What the two sharpness examples establish
+### M27. Optimal one-site extraction at criticality
 
-- **Central question:** Which conclusions follow from the examples, and which parameters must be held fixed when comparing powers?
-- **Understanding target:** Distinguish a small-record-information limit from a small-ground-state-correlation limit. Explain why the examples establish sharp information and correlation powers, while neither an optimal coefficient nor an optimal spatial decay rate follows. Keep the critical local-stiffness certificate distinct from both sharpness arguments.
-- **Dependencies and story role:** Integrates [M16](#m16), [M19](#m19), [M22](#m22), [M24](#m24), and [M26](#m26). It joins the separate examples to the corresponding parts of the universal result.
-- **Conceptual connection:** A matching law requires the upper and lower bounds to concern the same varying quantity and the same controlled resources.
-- **Source pointers:** [Exact examples and sharp exponents](../science/sharpness.md); [Interpretation: What the correlation bound adds](../science/interpretation.md#what-the-correlation-bound-adds) and [Relation to established results](../science/interpretation.md#relation-to-established-results).
+- **Central question:** Can a general measurement and feedback channel outperform the critical Ising protocol at large separation?
+- **Understanding target:** Use the local stiffness certificate and stationarity to establish unitary sufficiency on each weakly steered branch. Compute the Pauli commutator response and use the supporting affine bound on Alice's effects to recover Hotta's exact yield for large separation. Distinguish this distance limit from the weak-information and weak-link limits in M24 and M26.
+- **Dependencies and story role:** Uses [M12](#m12), [M18](#m18), [M22](#m22), and [M23](#m23). This links the nonzero critical stiffness to a sharp spatial law after the thermodynamic limit.
+- **Conceptual connection:** The useful response is a correlation with the receiver's energy derivative. In this model symmetry and stationarity leave only the $YY$ signal, even though the complete conditional state contains other correlations.
+- **Source pointers:** [Critical distance theorem](../science/critical_distance.md) · [Hotta's protocol and achieved yield](../references/RELATED_WORK.md#hotta2008) · [Watrous bridge for the critical result](ANCHOR_AND_BRIDGE.md#critical-ising-optimum).
 
 <a id="m28"></a>
 
@@ -346,7 +346,7 @@ This phase builds the local response estimate into the universal energy ceiling.
 ### M30. The complete energy–information argument
 
 - **Central question:** How do the local proof, universal bounds, examples, and physical qualifications form one scientific conclusion?
-- **Understanding target:** Explain the full chain from local stiffness and occupied support to a disturbance-dependent response, then to a quadratic conditional-energy bound, a linear information ceiling, and a squared correlation envelope. Connect the two sharpness examples to their respective powers and the critical Ising family to the finite local coefficient, while retaining the energy ledger and uniformity assumptions.
+- **Understanding target:** Explain how local stiffness and occupied support yield the quadratic conditional-energy bound, the linear information ceiling, and the squared correlation envelope. Connect the two sharpness examples to their limits. Explain the extra commutator calculation and measurement optimization needed for the exact one-site critical Ising result. Retain the energy ledger and uniformity assumptions.
 - **Dependencies and story role:** Integrates [M16](#m16), [M18](#m18), [M19](#m19), [M22](#m22), and [M27](#m27) through [M29](#m29), including their earlier dependencies. This is the narrative phase's synthesis and the endpoint of the complete map.
 - **Conceptual connection:** Ground-state correlations supply information for feedback, but local energetic resistance constrains how that information can become an average energy reduction. Universality, sharp powers, and applicability at criticality are supported by different parts of the same account.
-- **Source pointers:** [Theorem 1](../science/energy_information.md#theorem-1-conditional-distinguishability-and-information), [The quadratic correlation bound](../science/correlation_bounds.md#3-the-quadratic-correlation-bound), [Local excitation stiffness](../science/local_stiffness.md), [Sharp exponents](../science/sharpness.md), and [Physical interpretation](../science/interpretation.md); [Anchor and bridge](ANCHOR_AND_BRIDGE.md#reading-route).
+- **Source pointers:** [Theorem 1](../science/energy_information.md#theorem-1-conditional-distinguishability-and-information) · [The quadratic correlation bound](../science/correlation_bounds.md#3-the-quadratic-correlation-bound) · [Sharp exponents](../science/sharpness.md) · [Critical distance theorem](../science/critical_distance.md) · [Physical interpretation](../science/interpretation.md) · [Anchor and bridge](ANCHOR_AND_BRIDGE.md#reading-route).

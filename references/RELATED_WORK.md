@@ -13,9 +13,25 @@ $$
 
 Here $C$ includes the interaction terms changed by Bob, $\lambda_B$ is the smallest positive eigenvalue of the ground-state marginal on $B$, and $\kappa_B$ is a positive local stiffness for all local operators. A positive global spectral gap above a unique ground state is a sufficient choice. These conditions, together with the energy convention, determine the scope of each comparison below.
 
-Linear energy-information relations in specific QET models, quadratic signal response in explicit protocols, strong local passivity, quantum Pinsker, and exponential clustering are established ingredients. The contribution developed here is a nonperturbative bound for the full stated measurement and feedback class, with explicit support conditioning. It implies a squared connected-correlation bound when the additional Alice-side conditioning is controlled. It does not establish an exact distance exponent or a thermodynamic work balance for a controller implementing an irreversible channel.
+Linear energy-information relations in specific QET models, quadratic signal response in explicit protocols, strong local passivity, quantum Pinsker, and exponential clustering are established ingredients. The nonperturbative bound applies to the full stated measurement and feedback class, with explicit support conditioning. A separate [critical distance theorem](../science/critical_distance.md) proves the one-site optimum under the critical Ising assumptions.
 
-BibTeX entries are in [references.bib](references.bib). Source versions and theorem locations were checked on 28 October 2026. Where a location is identified as an arXiv equation or appendix, it refers to the explicitly linked version, rather than an assumed identical journal layout.
+BibTeX entries are in [references.bib](references.bib). Where a location is identified as an arXiv equation or appendix, it refers to the explicitly linked version.
+
+<a id="hotta2008"></a>
+
+## Hotta (2008): the critical Ising protocol and its yield
+
+**Reference:** M. Hotta, *A protocol for quantum energy distribution*, Physics Letters A **372**, 5671–5676 (2008). [Published article](https://doi.org/10.1016/j.physleta.2008.07.007) · [arXiv:0803.1512v4](https://arxiv.org/abs/0803.1512v4). BibTeX: Hotta2008.
+
+Section 5, Eqs. (19)–(23), specifies a projective $Y_a$ measurement and conditional $X_b$ rotation in the transverse-field Ising ground state. It gives $\xi=4J/\pi$, the signal $2J\langle Y_aY_b\rangle$ and the exact achieved yield. It also evaluates the $r^{-9/2}$ asymptotic with its coefficient at criticality. These are the attainment and correlation inputs to the present result. The [critical distance proof](../science/critical_distance.md) shows that the same value is optimal at sufficiently large separation over arbitrary one-site instruments and local CPTP receivers.
+
+<a id="ruckman2026"></a>
+
+## Ruckman (2026): resource accounting and finite-chain optimization
+
+**Reference:** M. Ruckman, *A resource theory of quantum energy teleportation*, preprint dated 23 September 2026. [Author's preprint](https://www.mattruckman.com/papers/qet-resource-theory/qet-resource-theory.pdf). BibTeX: Ruckman2026.
+
+Sections VII–VIII use the qubit local-ergotropy formula to optimize unitary feedback for a fixed measurement and compare against numerical channel optima on finite open Ising chains. The critical-chain numerical examples use $X$ measurement at the first site. The study also establishes resource-theoretic statements for finite-dimensional systems. The [critical distance theorem](../science/critical_distance.md) treats two single sites in the bulk thermodynamic limit and proves an upper bound over both all local effects and all conditional channels.
 
 <a id="hotta2010"></a>
 
